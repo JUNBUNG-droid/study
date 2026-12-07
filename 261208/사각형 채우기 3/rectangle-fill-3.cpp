@@ -1,13 +1,14 @@
 #include <iostream>
-#include <vector>
 
 using namespace std;
 
-int main() {
-    int n;
-    cin >> n;
+long long dp[1001];
 
-    vector<long long> dp(max(n + 1, 3));
+int main() {
+    const long long MOD = 1000000007;
+    int n;
+
+    cin >> n;
     dp[0] = 1;
     dp[1] = 2;
     dp[2] = 7;
@@ -18,5 +19,6 @@ int main() {
     }
 
     cout << dp[n] << "\n";
+
     return 0;
 }
